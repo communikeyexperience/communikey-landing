@@ -2357,7 +2357,7 @@ document.addEventListener("click", function (e) {
   var nodes = document.querySelector(".xray .nodes");
   if (nodes && !reduce && typeof g !== "undefined") {
     var items = nodes.querySelectorAll("div"), dotsN = nodes.querySelectorAll("i"), spans = nodes.querySelectorAll("span");
-    var armN = function () { g.set(nodes, { "--p": 0 }); g.set(dotsN, { opacity: 0, scale: 0.4 }); g.set(spans, { opacity: 0.25 }); };
+    var armN = function () { g.set(nodes, { "--p": 0 }); g.set(dotsN, { opacity: 0, scale: 0.4 }); g.set(spans, { opacity: 1 }); };
     var runN = function () {
       var tl = g.timeline();
       tl.to(nodes, { "--p": 1, duration: 2.4, ease: "power1.inOut" }, 0);
