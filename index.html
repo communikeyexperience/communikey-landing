@@ -2549,5 +2549,44 @@ document.addEventListener("click", function (e) {
   matchMedia("(min-width:941px)").addEventListener("change", function (q) { if (q.matches) set(false); });
 })();
 </script>
+<style>
+/* ogni tanto un'auto anni '50 percorre la strada di The Gap */
+#gap .arrive{position:relative;overflow:hidden}
+#gap .arrive>.wrap{position:relative;z-index:1}
+.auto50{position:absolute;left:0;top:0;width:600px;height:auto;max-width:none;transform-origin:0 0;pointer-events:none;opacity:0;z-index:0}
+@media(max-width:1000px){#gap .arrive{background-position:80% 70%!important}}
+</style>
+<script>
+(function () {
+  var box = document.querySelector("#gap .arrive");
+  if (!box || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var img = document.createElement("img");
+  img.src = "assets/cat/auto-rossa.svg"; img.alt = ""; img.className = "auto50"; img.setAttribute("aria-hidden", "true");
+  box.insertBefore(img, box.firstChild);
+  var T = 11000, start = 0, raf = 0, timer = 0, seen = false;
+  // stesse coordinate del disegno di sfondo (1920x1080, posizione come il CSS)
+  function draw(k) {
+    var w = box.clientWidth, h = box.clientHeight, s = Math.max(w / 1920, h / 1080);
+    var ox = (w - 1920 * s) * (matchMedia("(max-width:1000px)").matches ? .8 : .5), oy = (h - 1080 * s) * .7;
+    var d = .7 + 34 * Math.pow(k, 2.2);
+    var cw = 320 / d * s, X = ox + (1360 + 235 / d) * s, Y = oy + (700 + 330 / d) * s;
+    img.style.transform = "translate(" + (X - cw / 2) + "px," + (Y - cw * .733 * .93) + "px) scale(" + cw / 600 + ")";
+    img.style.opacity = d < 14 ? 1 : Math.max(0, 1 - (d - 14) / 16);
+  }
+  function step(now) {
+    if (!start) start = now;
+    var k = (now - start) / T;
+    if (k >= 1) { img.style.opacity = 0; raf = 0; next(14000 + Math.random() * 10000); return; }
+    draw(k); raf = requestAnimationFrame(step);
+  }
+  function go() { timer = 0; start = 0; raf = requestAnimationFrame(step); }
+  function next(ms) { clearTimeout(timer); timer = setTimeout(go, ms); }
+  new IntersectionObserver(function (e) {
+    seen = e[0].isIntersecting;
+    if (seen && !raf && !timer) next(1500);
+    if (!seen) { clearTimeout(timer); timer = 0; if (raf) cancelAnimationFrame(raf); raf = 0; img.style.opacity = 0; }
+  }, { threshold: .35 }).observe(box);
+})();
+</script>
 </body>
 </html>
