@@ -890,6 +890,25 @@ body{padding-bottom:0!important}
  ]
 }
 </script>
+<style>
+/* menu su telefono e tablet */
+.burger{display:none}
+@media(max-width:940px){
+  nav .wrap{position:relative;gap:10px}
+  nav .logo{margin-right:auto}
+  .burger{display:grid;place-items:center;flex:none;width:42px;height:42px;padding:0;background:none;border:1px solid rgba(212,177,110,.55);border-radius:6px;cursor:pointer}
+  .burger span,.burger span:before,.burger span:after{display:block;width:18px;height:2px;background:#F4F1E9;border-radius:2px;transition:transform .2s ease,background .2s ease}
+  .burger span:before,.burger span:after{content:"";position:absolute;left:0}
+  .burger span{position:relative}
+  .burger span:before{top:-6px}.burger span:after{top:6px}
+  .burger[aria-expanded="true"] span{background:transparent}
+  .burger[aria-expanded="true"] span:before{transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:after{transform:translateY(-6px) rotate(-45deg)}
+  nav ul.open{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;margin:0;padding:6px 0 10px;background:#12151C;border-bottom:1px solid rgba(212,177,110,.45);max-height:calc(100svh - 70px);overflow:auto}
+  nav ul.open a{display:block;padding:14px var(--pad);font-size:16px;color:#F4F1E9}
+}
+@media(max-width:360px){nav .btn{padding:0 10px!important}nav .logo img{width:84px;height:auto}}
+</style>
 </head>
 <body>
 <a class="skip" href="#gap">Vai al contenuto</a>
@@ -897,7 +916,7 @@ body{padding-bottom:0!important}
 
 <nav><div class="wrap">
   <a class="logo" href="#top"><img class="logo-img" src="assets/logo.webp" width="485" height="150" alt="Com &amp; Key Experience"></a>
-  <ul>
+  <ul id="menu">
     <li><a href="#communikey">Come si parte</a></li>
     <li><a href="#plugin">Il plugin</a></li>
     <li><a href="#zirkonia"><span class="zbr">ZirkonIA<sup>™</sup></span></a></li>
@@ -905,6 +924,7 @@ body{padding-bottom:0!important}
     <li><a href="#contatto">Il contatto</a></li>
   </ul>
   <a class="btn btn-p" href="https://wa.me/393484925505" data-wa-text="Buongiorno%2C%20vi%20sto%20contattando%20per%20la%20consulenza%20iniziale%20di%20Com%20%26%20Key%20Experience.%20Vorrei%20raccontarvi%20la%20situazione%20della%20mia%20azienda%2C%20chi%20sono%20e%20dove%20voglio%20arrivare." target="_blank" rel="noopener">Candidati per una call</a>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><span></span></button>
 </div></nav>
 
 <main id="top">
@@ -2509,6 +2529,18 @@ document.addEventListener("click", function (e) {
   function ask() { if (!queued) { queued = true; requestAnimationFrame(draw); } }
   addEventListener("scroll", ask, { passive: true }); addEventListener("resize", ask);
   draw();
+})();
+</script>
+<script>
+(function () {
+  var b = document.querySelector(".burger"), m = document.getElementById("menu");
+  if (!b || !m) return;
+  function set(open) { m.classList.toggle("open", open); b.setAttribute("aria-expanded", open); b.setAttribute("aria-label", open ? "Chiudi il menu" : "Apri il menu"); }
+  b.addEventListener("click", function () { set(b.getAttribute("aria-expanded") !== "true"); });
+  m.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && m.classList.contains("open")) { set(false); b.focus(); } });
+  document.addEventListener("click", function (e) { if (!e.target.closest("nav")) set(false); });
+  matchMedia("(min-width:941px)").addEventListener("change", function (q) { if (q.matches) set(false); });
 })();
 </script>
 </body>
