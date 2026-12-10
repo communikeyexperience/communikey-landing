@@ -2561,7 +2561,7 @@ document.addEventListener("click", function (e) {
   var box = document.querySelector("#gap .arrive");
   if (!box || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var img = document.createElement("img");
-  img.src = "assets/cat/auto-rossa.svg"; img.alt = ""; img.className = "auto50"; img.setAttribute("aria-hidden", "true");
+  img.src = "assets/cat/auto-rossa.svg?v=2"; img.alt = ""; img.className = "auto50"; img.setAttribute("aria-hidden", "true");
   box.insertBefore(img, box.firstChild);
   var T = 11000, start = 0, raf = 0, timer = 0, seen = false;
   // stesse coordinate del disegno di sfondo (1920x1080, posizione come il CSS)
@@ -2570,7 +2570,7 @@ document.addEventListener("click", function (e) {
     var ox = (w - 1920 * s) * (matchMedia("(max-width:1000px)").matches ? .8 : .5), oy = (h - 1080 * s) * .7;
     var d = .7 + 34 * Math.pow(k, 2.2);
     var cw = 320 / d * s, X = ox + (1360 + 235 / d) * s, Y = oy + (700 + 330 / d) * s;
-    img.style.transform = "translate(" + (X - cw / 2) + "px," + (Y - cw * .733 * .93) + "px) scale(" + cw / 600 + ")";
+    img.style.transform = "translate(" + (X - cw / 2) + "px," + (Y - cw * .92 * .928) + "px) scale(" + cw / 600 + ")";
     img.style.opacity = d < 14 ? 1 : Math.max(0, 1 - (d - 14) / 16);
   }
   function step(now) {
