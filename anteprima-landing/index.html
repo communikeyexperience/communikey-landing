@@ -693,17 +693,11 @@ nav .btn{min-height:42px}
 #communikey .venn .vc{fill:rgba(212,177,110,.07);stroke:rgba(212,177,110,.8)}
 
 /* v0.4: si entra nella serratura scorrendo; l'header resta */
-.mapsec{padding-block:clamp(40px,6vw,76px);background:var(--ink)}
-.mapsec .imap{background:#141821;border:1px solid var(--line)}
 html.zoom .gate{height:200vh}
 html.zoom .sec.hero{position:sticky;top:var(--nav,63px);height:calc(100vh - var(--nav,63px));height:calc(100svh - var(--nav,63px));min-height:0;display:flex;padding-block:0!important;background:var(--ink)}
 html.zoom .hero .wrap{padding-bottom:64px;margin:0 auto}
 html.zoom .hero-copy{opacity:var(--one,1);transform:translateY(calc((var(--one,1) - 1) * 40px))}
 html.zoom .hero.gone .hero-copy{visibility:hidden}
-html.zoom .mapsec{margin-top:calc(var(--nav,63px) - 100vh);min-height:calc(100vh - var(--nav,63px));display:flex;align-items:center;position:relative;z-index:2;opacity:0}
-html.zoom .mapsec>.wrap{width:100%}
-.mapsec>.wrap>.lead{color:var(--cream);margin:0 0 14px}
-.mapsec>.wrap>.small{color:var(--dim);margin:0 0 28px}
 @media(max-width:1000px){
   html.zoom .scene{position:absolute;inset:0;width:100%;height:100%;max-height:none;aspect-ratio:auto}
   html.zoom .hero .wrap{position:absolute;inset:0;padding-bottom:76px;margin:0}
@@ -719,6 +713,19 @@ html.zoom .mapsec>.wrap{width:100%}
   html.zoom .hero.gone:after{opacity:0}
   html.zoom .hero.gone .hero-copy{visibility:visible}
 }
+
+/* v0.6: l'arrivo. La foto si cambia qui sotto (--arrivo) */
+#gap{--arrivo:url("assets/cat/portico.webp");padding-top:0!important}
+#gap .arrive{min-height:calc(100vh - var(--nav,63px));min-height:calc(100svh - var(--nav,63px));display:flex;align-items:center;margin-bottom:var(--sec);background:linear-gradient(90deg,rgba(244,241,233,.96) 0,rgba(244,241,233,.86) 34%,rgba(244,241,233,0) 62%),var(--arrivo) 50% 62%/cover}
+#gap .arrive .wrap{width:100%}
+#gap .arrive h2{font-size:clamp(44px,6.4vw,92px);max-width:9.5em;margin-bottom:0}
+html.zoom #gap{margin-top:calc(var(--nav,63px) - 100vh);position:relative;z-index:2;opacity:0}
+.intro{background:var(--ink);color:var(--cream);padding-block:44px;margin:calc(-1 * var(--sec)) 0 var(--sec)}
+.intro:has(>.wrap:empty){display:none}
+.intro .lead{color:var(--cream);margin:0 0 14px}
+.intro .small{color:rgba(244,241,233,.66)}
+.intro .small b{color:var(--cream)}
+@media(max-width:1000px){#gap .arrive{align-items:flex-end;padding-bottom:96px;background:linear-gradient(0deg,rgba(244,241,233,.97) 0,rgba(244,241,233,.9) 38%,rgba(244,241,233,0) 68%),var(--arrivo) 40% 40%/cover}#gap .arrive h2{font-size:clamp(38px,11vw,60px)}}
 </style>
 </head>
 <body>
@@ -783,40 +790,20 @@ html.zoom .mapsec>.wrap{width:100%}
   </div>
 </section>
 </div>
-<section class="sec mapsec" style="--a:#12151C;--b:#12151C"><div class="wrap">
-    <!-- INTELLIGENCE MAP: da A a B. Decorativa (aria-hidden); il contenuto vive nell'HTML sopra. -->
-    <figure class="imap" id="imap" role="img" aria-label="Animazione decorativa: da un punto A, la situazione attuale, a un punto B, l'obiettivo. Informazioni, riunioni e dati sparsi vengono letti, collegati e ordinati in un percorso.">
-      <svg id="imap-svg" viewBox="0 0 1200 520" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet">
-        <!-- Fallback statico (senza JavaScript): A → percorso → B -->
-        <path d="M70 260H1130" stroke="#D4B16E" stroke-width="1.6" fill="none"/>
-        <circle cx="70" cy="260" r="6" fill="#F4F1E9"/><circle cx="1130" cy="260" r="9" fill="#D4B16E"/>
-        <g font-family="Montserrat,monospace" font-size="11" fill="#F4F1E9" text-anchor="middle">
-          <rect x="242" y="245" width="116" height="30" fill="none" stroke="#D4B16E"/><text x="300" y="264">CONTESTO</text>
-          <rect x="462" y="245" width="116" height="30" fill="none" stroke="#D4B16E"/><text x="520" y="264">LETTURA</text>
-          <rect x="682" y="245" width="116" height="30" fill="none" stroke="#D4B16E"/><text x="740" y="264">DIREZIONE</text>
-          <rect x="902" y="245" width="116" height="30" fill="none" stroke="#D4B16E"/><text x="960" y="264">SISTEMA</text>
-          <text x="70" y="230" font-size="20">A</text><text x="1130" y="220" font-size="22" fill="#D4B16E">B</text>
-        </g>
-      </svg>
-      <span class="lb tl"><i class="rec"></i>REC · COM &amp; KEY EXPERIENCE / INTELLIGENCE SESSION</span>
-      <span class="lb tr">CASE 0001 · STATUS / ACTIVE</span>
-      <span class="lb bl" id="imap-status">ANALYSING CONTEXT</span>
-      <span class="lb br" aria-hidden="true"><span data-step="0">CONTEXT</span><i>→</i><span data-step="1">INTELLIGENCE</span><i>→</i><span data-step="2">DIRECTION</span><i>→</i><span data-step="3">SYSTEM</span></span>
-    </figure>
-</div></section>
+
 
 <!-- SEQUENZA -->
-<section class="pipe" style="--a:#3A0F52;--b:#1A1F29" aria-label="Il nostro processo">
-  <div class="wrap"><span>Obiettivo</span><i>→</i><span>Contesto</span><i>→</i><span>Lettura</span><i>→</i><span>Direzione</span><i>→</i><span>Sistema</span><i>→</i><span>Esecuzione</span></div>
-</section>
+
 
 <!-- THE GAP -->
-<div class="photo" style="background-image:url(assets/cat/portico.webp);background-position:50% 62%" aria-hidden="true"></div>
 <section class="sec light cat-light" id="gap" style="--a:#F4F1E9;--b:#F4F1E9">
-  <div class="wrap two">
-    <div>
+  <div class="arrive"><div class="wrap">
       <div class="eyebrow">The gap</div>
       <h2>Sai cosa vuoi ottenere. Il problema è <em class="g">come arrivarci.</em></h2>
+  </div></div>
+  <div class="intro"><div class="wrap"></div></div>
+  <div class="wrap two">
+    <div>
       <p class="lead"><b>Avere una meta non significa conoscere già la strada.</b></p>
       <p class="small">Tra il punto in cui si trova oggi la tua impresa e quello in cui vuole arrivare esiste un contesto fatto di persone, conoscenze, numeri, decisioni, abitudini, vincoli, opportunità e segnali che spesso vengono osservati separatamente.</p>
       <p class="gkey">Prima di capire come muoversi, bisogna rendere leggibile il punto di partenza.</p>
@@ -836,6 +823,9 @@ html.zoom .mapsec>.wrap{width:100%}
       </svg>
     </figure>
   </div>
+</section>
+<section class="pipe" style="--a:#3A0F52;--b:#1A1F29" aria-label="Il nostro processo">
+  <div class="wrap"><span>Obiettivo</span><i>→</i><span>Contesto</span><i>→</i><span>Lettura</span><i>→</i><span>Direzione</span><i>→</i><span>Sistema</span><i>→</i><span>Esecuzione</span></div>
 </section>
 
 <!-- THE COST OF NO DIRECTION -->
@@ -2242,22 +2232,22 @@ document.addEventListener("click", function (e) {
 /* Si entra nella serratura: lo scorrimento ingrandisce la scena (viewBox, resta vettoriale), poi compare la mappa.
    Scorrimento normale del browser; con prefers-reduced-motion la pagina resta ferma. */
 (function () {
-  var gate = document.querySelector(".gate"), svg = document.querySelector(".scene"), map = document.querySelector(".mapsec"), nav = document.querySelector("nav");
+  var gate = document.querySelector(".gate"), svg = document.querySelector(".scene"), map = document.querySelector("#gap"), nav = document.querySelector("nav");
   if (!gate || !svg) return;
   var narrow = matchMedia("(max-width:1000px)"), still = matchMedia("(prefers-reduced-motion: reduce)");
   var root = document.documentElement, hero = gate.querySelector(".hero"), queued = false;
   function seg(p, a, b) { return Math.min(1, Math.max(0, (p - a) / (b - a))); }
   function lerp(a, b, t) { return a + (b - a) * t; }
-  var copy = gate.querySelector(".hero-copy"), btns = copy.querySelector(".btns"), box = map.querySelector(".wrap");
+  var copy = gate.querySelector(".hero-copy"), btns = copy.querySelector(".btns"), box = map.querySelector(".intro>.wrap");
   var extra = [copy.querySelector(".lead"), copy.querySelector(".small")], moved = false;
   function place(inside) {
     if (inside === moved) return; moved = inside;
-    extra.forEach(function (n) { if (inside) box.insertBefore(n, box.querySelector(".imap")); else copy.insertBefore(n, btns); });
+    extra.forEach(function (n) { if (inside) box.appendChild(n); else copy.insertBefore(n, btns); });
   }
   function draw() {
     queued = false;
     var base = narrow.matches ? [1040, 140, 640, 800] : [0, 0, 1920, 1080];
-    if (still.matches) { place(false); root.classList.remove("zoom"); svg.setAttribute("viewBox", base.join(" ")); return; }
+    if (still.matches) { place(false); root.classList.remove("zoom"); map.style.opacity = map.style.transform = map.style.pointerEvents = ""; svg.setAttribute("viewBox", base.join(" ")); return; }
     root.classList.add("zoom");
     place(narrow.matches);
     root.style.setProperty("--nav", nav.offsetHeight + "px");
@@ -2273,7 +2263,8 @@ document.addEventListener("click", function (e) {
     var one = 1 - seg(p, .03, .24);
     hero.classList.toggle("gone", one === 0);
     var inside = seg(p, .78, .96);
-    map.style.opacity = inside; map.style.pointerEvents = inside > .5 ? "" : "none";
+    map.style.opacity = inside;
+    map.style.transform = p > .7 && p < 1 ? "translateY(" + -(1 - p) * run + "px)" : ""; map.style.pointerEvents = inside > .5 ? "" : "none";
   }
   function ask() { if (!queued) { queued = true; requestAnimationFrame(draw); } }
   addEventListener("scroll", ask, { passive: true }); addEventListener("resize", ask);
