@@ -831,7 +831,7 @@ body{padding-bottom:0!important}
       "itemOffered": {
        "@type": "Service",
        "name": "Strategic Intelligence",
-       "description": "Ricerca, mercato, scenari, posizionamento."
+       "description": "Ricerca, mercato, scenari, posizionamento. Com & Key Experience parte da quello che l'impresa sa già e da quello che succede intorno a lei. Ascoltiamo l'imprenditore e le persone, raccogliamo numeri e documenti, studiamo mercato e concorrenti, disegniamo gli scenari possibili. Il risultato è una lettura chiara di dove si trova oggi l'azienda, quale posizione può occupare e quale decisione merita di venire prima."
       }
      },
      {
@@ -839,7 +839,7 @@ body{padding-bottom:0!important}
       "itemOffered": {
        "@type": "Service",
        "name": "Systems & Processes",
-       "description": "Flussi, procedure, conoscenza, automazioni."
+       "description": "Flussi, procedure, conoscenza, automazioni. Una buona direzione ha bisogno di un'organizzazione che la sostenga. Osserviamo come si lavora davvero, mettiamo in ordine flussi e responsabilità, scriviamo procedure semplici e custodiamo la conoscenza che oggi vive nella testa delle persone. Le attività ripetitive diventano automazioni, così il tempo torna a chi deve decidere, seguire i clienti e far crescere l'impresa."
       }
      },
      {
@@ -847,7 +847,7 @@ body{padding-bottom:0!important}
       "itemOffered": {
        "@type": "Service",
        "name": "Technology & AI",
-       "description": "AI, integrazioni, sviluppo, prototipi."
+       "description": "AI, integrazioni, sviluppo, prototipi. Scegliamo la tecnologia a partire dall'obiettivo. Introduciamo assistenti di intelligenza artificiale nel lavoro quotidiano, colleghiamo tra loro gli strumenti che l'azienda usa già, sviluppiamo soluzioni su misura e costruiamo prototipi per provare un'idea prima di investirci. Con ZirkonIA, il nostro ecosistema proprietario, conversazioni, documenti e decisioni diventano la memoria operativa dell'impresa."
       }
      },
      {
@@ -855,7 +855,7 @@ body{padding-bottom:0!important}
       "itemOffered": {
        "@type": "Service",
        "name": "Brand & Experience",
-       "description": "Identità, design, esperienza del cliente."
+       "description": "Identità, design, esperienza del cliente. La marca è ciò che le persone riconoscono e raccontano di un'impresa. La facciamo emergere dalla sua storia e dal pubblico a cui si rivolge: posizionamento, nome, logo, payoff, identità visiva e design. Curiamo l'esperienza del cliente in ogni punto di contatto e la cultura interna, perché quello che l'azienda promette fuori nasce da come si vive dentro."
       }
      },
      {
@@ -863,7 +863,7 @@ body{padding-bottom:0!important}
       "itemOffered": {
        "@type": "Service",
        "name": "Content & Media",
-       "description": "Foto, video, copy, editoria, produzione."
+       "description": "Foto, video, copy, editoria, produzione. Diamo forma e voce alla direzione scelta. Scriviamo i testi, realizziamo fotografie e video, organizziamo la direzione editoriale per social, sito, stampa ed eventi. Ogni contenuto nasce da una strategia e ha un compito preciso: far capire il valore dell'impresa a chi la incontra e costruire nel tempo un patrimonio di materiali che resta all'azienda."
       }
      },
      {
@@ -871,7 +871,7 @@ body{padding-bottom:0!important}
       "itemOffered": {
        "@type": "Service",
        "name": "Activation",
-       "description": "Advertising, campagne, landing, misurazione."
+       "description": "Advertising, campagne, landing, misurazione. È il momento in cui il progetto incontra il mercato. Progettiamo campagne pubblicitarie, pagine di atterraggio, percorsi per raccogliere contatti, email e gestione dei clienti. Misuriamo quello che succede, leggiamo i risultati insieme e correggiamo la rotta. Quando serve una competenza verticale attiviamo professionisti specializzati, con una regia unica che tiene tutto collegato all'obiettivo."
       }
      }
     ]
@@ -917,6 +917,46 @@ body{padding-bottom:0!important}
 #gap .gkey:before{margin-bottom:16px}
 #gap .gclose{margin-top:34px;padding:22px 0;border-width:1px 0;border-style:solid;border-color:rgba(126,95,46,.35);background:none;box-shadow:none;border-radius:0}
 #gap .gclose p{font:italic 300 clamp(21px,1.9vw,25px)/1.35 Fraunces,Georgia,serif;color:#7E5F2E}
+</style>
+<style>
+/* le sei voci si aprono al clic: numero, titolo e riga */
+.sats{align-items:start}
+.sats details{counter-increment:a;border-bottom:1px solid var(--line)}
+.sats summary{display:grid;grid-template-columns:52px 1fr 28px;column-gap:20px;align-items:center;padding:24px 0;cursor:pointer;list-style:none}
+.sats summary::-webkit-details-marker{display:none}
+.sats summary:before{content:"0" counter(a);grid-column:1;grid-row:1/3;width:52px;height:52px;display:grid;place-items:center;font:400 18px var(--serif);color:var(--cream);background:#262C39;border:1px solid rgba(212,177,110,.45)}
+.sats details:nth-child(2) summary:before{background:#5A1F28}
+.sats details:nth-child(3) summary:before{background:#3C4433}
+.sats details:nth-child(4) summary:before{background:#1F3A44}
+.sats details:nth-child(5) summary:before{background:#B08B4F;color:#12151C}
+.sats details:nth-child(6) summary:before{background:#7E3B28}
+.sats summary:after{content:"+";grid-column:3;grid-row:1/3;justify-self:end;font:300 30px/1 var(--serif);color:#7E5F2E;transition:transform .25s ease}
+.sats details[open] summary:after{transform:rotate(45deg)}
+.sats summary b{grid-column:2;grid-row:1}
+.sats summary span{grid-column:2;grid-row:2}
+.sats summary:hover b{color:#7E5F2E}
+.sats summary:focus-visible{outline:2px solid #7E5F2E;outline-offset:3px}
+.sats details p{font:400 16px/1.7 Inter,sans-serif;color:#3F424B;margin:0;padding:0 0 26px 72px;max-width:62ch}
+@media(max-width:560px){.sats summary{grid-template-columns:44px 1fr 24px;column-gap:14px}.sats summary:before{width:44px;height:44px;font-size:16px}.sats details p{padding-left:0}}
+</style>
+<style>
+/* logo grande sopra la riga di apertura, largo quanto la scritta (solo schermi grandi) */
+.hero-logo{display:none}
+@media(min-width:1001px){
+  .hero-copy .hero-mark{width:max-content;max-width:100%}
+  .hero-logo{display:block;width:0;min-width:100%;height:auto;max-height:17vh;object-fit:contain;object-position:left bottom;margin:0 0 30px}
+  .hero-mark .kicker{margin-top:0}
+}
+@media(min-width:1001px) and (max-height:900px){
+  .hero .wrap{padding-block:0!important}
+  .hero .hero-logo{max-height:none;margin-bottom:2vh}
+  .hero .kicker{letter-spacing:.05em!important;margin-bottom:1.8vh}
+  .hero .hero-copy h1{font-size:min(44px,5.4vh)!important;line-height:1.14;margin-bottom:1.6vh}
+  .hero .hero-copy .lead{font-size:min(17px,2.15vh);line-height:1.45;margin-bottom:1vh}
+  .hero .hero-copy .small{font-size:min(14.5px,1.9vh);line-height:1.45;margin-top:0!important}
+  .hero .hero-copy .btns{margin-top:2.2vh}
+  .hero .hero-copy .btns .btn{min-height:min(48px,6.4vh)}
+}
 </style>
 </head>
 <body>
@@ -972,7 +1012,7 @@ body{padding-bottom:0!important}
 </svg>
   <div class="wrap">
     <div class="hero-copy">
-      <p class="kicker">Strategic Intelligence · Direction · Systems · Development</p>
+      <div class="hero-mark"><img class="hero-logo" src="assets/logo-grande.webp" width="1200" height="371" alt="" aria-hidden="true"><p class="kicker">Strategic Intelligence · Direction · Systems · Development</p></div>
       <h1><span>Raccontaci dove vuoi portare la tua impresa.</span><span><em class="g">Costruiremo con te il&nbsp;sistema per arrivarci.</em></span></h1>
       <p class="lead">Com &amp; Key Experience affianca imprenditori e aziende quando l'obiettivo è troppo importante per essere ridotto a una campagna, un sito, un software o una singola consulenza.</p>
       <p class="small" style="margin-top:14px"><b style="color:#fff">Entriamo nel tuo contesto.</b> Ascoltiamo, raccogliamo informazioni, colleghiamo ciò che normalmente rimane separato. Poi costruiamo una lettura, definiamo una direzione e la trasformiamo in un progetto concreto.</p>
@@ -1150,12 +1190,12 @@ body{padding-bottom:0!important}
       </div>
     </div>
     <div class="sats">
-      <div><b>Strategic Intelligence</b><span>Ricerca, mercato, scenari, posizionamento.</span></div>
-      <div><b>Systems &amp; Processes</b><span>Flussi, procedure, conoscenza, automazioni.</span></div>
-      <div><b>Technology &amp; AI</b><span>AI, integrazioni, sviluppo, prototipi.</span></div>
-      <div><b>Brand &amp; Experience</b><span>Identità, design, esperienza del cliente.</span></div>
-      <div><b>Content &amp; Media</b><span>Foto, video, copy, editoria, produzione.</span></div>
-      <div><b>Activation</b><span>Advertising, campagne, landing, misurazione.</span></div>
+      <details class="sat"><summary><b>Strategic Intelligence</b><span>Ricerca, mercato, scenari, posizionamento.</span></summary><p>Com &amp; Key Experience parte da quello che l'impresa sa già e da quello che succede intorno a lei. Ascoltiamo l'imprenditore e le persone, raccogliamo numeri e documenti, studiamo mercato e concorrenti, disegniamo gli scenari possibili. Il risultato è una lettura chiara di dove si trova oggi l'azienda, quale posizione può occupare e quale decisione merita di venire prima.</p></details>
+      <details class="sat"><summary><b>Systems &amp; Processes</b><span>Flussi, procedure, conoscenza, automazioni.</span></summary><p>Una buona direzione ha bisogno di un'organizzazione che la sostenga. Osserviamo come si lavora davvero, mettiamo in ordine flussi e responsabilità, scriviamo procedure semplici e custodiamo la conoscenza che oggi vive nella testa delle persone. Le attività ripetitive diventano automazioni, così il tempo torna a chi deve decidere, seguire i clienti e far crescere l'impresa.</p></details>
+      <details class="sat"><summary><b>Technology &amp; AI</b><span>AI, integrazioni, sviluppo, prototipi.</span></summary><p>Scegliamo la tecnologia a partire dall'obiettivo. Introduciamo assistenti di intelligenza artificiale nel lavoro quotidiano, colleghiamo tra loro gli strumenti che l'azienda usa già, sviluppiamo soluzioni su misura e costruiamo prototipi per provare un'idea prima di investirci. Con ZirkonIA, il nostro ecosistema proprietario, conversazioni, documenti e decisioni diventano la memoria operativa dell'impresa.</p></details>
+      <details class="sat"><summary><b>Brand &amp; Experience</b><span>Identità, design, esperienza del cliente.</span></summary><p>La marca è ciò che le persone riconoscono e raccontano di un'impresa. La facciamo emergere dalla sua storia e dal pubblico a cui si rivolge: posizionamento, nome, logo, payoff, identità visiva e design. Curiamo l'esperienza del cliente in ogni punto di contatto e la cultura interna, perché quello che l'azienda promette fuori nasce da come si vive dentro.</p></details>
+      <details class="sat"><summary><b>Content &amp; Media</b><span>Foto, video, copy, editoria, produzione.</span></summary><p>Diamo forma e voce alla direzione scelta. Scriviamo i testi, realizziamo fotografie e video, organizziamo la direzione editoriale per social, sito, stampa ed eventi. Ogni contenuto nasce da una strategia e ha un compito preciso: far capire il valore dell'impresa a chi la incontra e costruire nel tempo un patrimonio di materiali che resta all'azienda.</p></details>
+      <details class="sat"><summary><b>Activation</b><span>Advertising, campagne, landing, misurazione.</span></summary><p>È il momento in cui il progetto incontra il mercato. Progettiamo campagne pubblicitarie, pagine di atterraggio, percorsi per raccogliere contatti, email e gestione dei clienti. Misuriamo quello che succede, leggiamo i risultati insieme e correggiamo la rotta. Quando serve una competenza verticale attiviamo professionisti specializzati, con una regia unica che tiene tutto collegato all'obiettivo.</p></details>
     </div>
   </div>
 </section>
