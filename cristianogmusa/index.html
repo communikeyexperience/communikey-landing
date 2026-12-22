@@ -111,6 +111,14 @@ header.barra nav a:hover{text-decoration:underline;text-underline-offset:.3em;te
 .zk h3 span:nth-child(2){margin-left:1.1em}
 .zk .testo{grid-column:inizio/6;margin-top:clamp(40px,6vw,110px)}
 
+/* la mia storia */
+.storia{padding-top:clamp(80px,12vw,200px)}
+.storia h2{font-size:clamp(46px,9.4vw,168px)}
+.storia h2 .i{display:block;color:var(--rosso);margin-left:.55em;white-space:nowrap}
+.storia .testo{grid-column:inizio/9;columns:2;column-gap:calc(var(--g)*1.6);margin-top:clamp(36px,5vw,90px)}
+.storia .testo p{break-inside:avoid}
+.storia .fine{grid-column:9/fine;align-self:end;font-size:clamp(34px,4.6vw,82px);line-height:.98;padding-left:var(--g)}
+
 /* 4. credo */
 .credo{padding-top:clamp(80px,12vw,200px)}
 .credo h2{font-size:clamp(44px,8.4vw,150px);grid-column:inizio/fine}
@@ -163,6 +171,8 @@ footer div{margin-top:clamp(40px,5vw,80px)}
   .zk .f{width:100%;opacity:.4}
   .v2 figure img{object-position:86% 50%;-webkit-mask-image:none;mask-image:none}
   .credo dl{columns:1}
+  .storia h2{font-size:12.4vw}.storia h2 .i{margin-left:0;font-size:.94em}
+  .storia .testo{columns:1}.storia .fine{padding:0;margin-top:36px;font-size:11vw}
   .metodo .coach{margin-top:28px}
   .metodo ol{grid-template-columns:1fr;gap:26px}
   .metodo li{display:grid;grid-template-columns:64px 1fr;align-items:start}
@@ -194,16 +204,16 @@ footer div{margin-top:clamp(40px,5vw,80px)}
 }
 /* tratti sottili del Bodoni: di suo, ai corpi grandi li assottiglia fino a farli sparire. Numero piu' basso = tratti piu' spessi */
 .t,.cap::first-letter,.metodo li::before{font-variation-settings:"opsz" 16}
-.uno h2,.viaggi-t h2,.v1 .r1,.v2 h3,.ck h3,.zk h3,.credo h2,.metodo h2,footer h2 span{font-variation-settings:"opsz" 24}
+.uno h2,.viaggi-t h2,.v1 .r1,.v2 h3,.ck h3,.zk h3,.storia h2,.credo h2,.metodo h2,footer h2 span{font-variation-settings:"opsz" 24}
 .metodo h2 span{font-variation-settings:"opsz" 18}
 .apre h1,.fascia .b,.salto .w{font-variation-settings:"opsz" 40}
-@media (max-width:820px){.uno h2,.viaggi-t h2,.v1 .r1,.v2 h3,.ck h3,.zk h3,.credo h2,.metodo h2,footer h2 span{font-variation-settings:"opsz" 16}.apre h1,.fascia .b,.salto .w{font-variation-settings:"opsz" 24}}
+@media (max-width:820px){.uno h2,.viaggi-t h2,.v1 .r1,.v2 h3,.ck h3,.zk h3,.storia h2,.credo h2,.metodo h2,footer h2 span{font-variation-settings:"opsz" 16}.apre h1,.fascia .b,.salto .w{font-variation-settings:"opsz" 24}}
 </style>
 </head>
 <body>
 <header class="barra">
   <a class="t" href="#su" aria-label="Musa, torna in alto">Musa</a>
-  <nav aria-label="Sezioni"><a href="#chi">Chi sono</a><a href="#viaggi">I viaggi</a><a href="#imprese">Le imprese</a><a href="#credo">In cosa credo</a><a href="#parliamone">Parliamone</a></nav>
+  <nav aria-label="Sezioni"><a href="#chi">Chi sono</a><a href="#viaggi">I viaggi</a><a href="#imprese">Le imprese</a><a href="#storia">La mia storia</a><a href="#credo">In cosa credo</a><a href="#parliamone">Parliamone</a></nav>
 </header>
 
 <main id="su">
@@ -296,6 +306,19 @@ footer div{margin-top:clamp(40px,5vw,80px)}
     </div>
   </article>
 </div>
+
+<section class="g storia" id="storia">
+  <h2 class="t">Ho cambiato<br>la materia, <span class="i">non la concezione.</span></h2>
+  <div class="testo">
+    <p class="cap">Da bambino andavo nel cantiere della casa dei miei genitori, recuperavo pezzi di legno, chiodi e tubi, e ci costruivo astronavi. Le conservo ancora.</p>
+    <p>Il primo mondo in cui sono entrato davvero è stato quello dei testi antichi. Ci sono rimasto a lungo, tra il dottorato e la ricerca, e lì ho trovato un metodo che non ho più lasciato.</p>
+    <p>Intanto avevo cominciato a studiare fotografia. Quando il viaggio della ricerca è finito, quella passione è diventata il mio mestiere. Con la macchina fotografica ho imparato a cercare nelle persone quello che loro non vedono di sé.</p>
+    <p>Dalle immagini alla comunicazione, e da lì alle imprese: così è nata Com &amp; Key Experience. Sono ripartito ancora una volta da capo, studiando il marketing e l’intelligenza artificiale.</p>
+    <p>ZirkonIA è cominciata da un mio limite: quello che non annoto, lo dimentico. Mi serviva qualcosa che ricordasse al posto mio e mi aiutasse a ragionare meglio.</p>
+    <p>Quello che ho imparato in un viaggio ritorna sempre in quello dopo. Cambia la materia, restano il metodo e l’interesse.</p>
+  </div>
+  <p class="t fine">Il futuro ha radici <i>nel passato.</i></p>
+</section>
 
 <section class="g credo" id="credo">
   <h2 class="t">In cosa <i>credo</i></h2>
