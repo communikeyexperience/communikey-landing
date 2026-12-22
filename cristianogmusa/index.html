@@ -140,7 +140,7 @@ footer div{margin-top:clamp(40px,5vw,80px)}
   .apre{height:calc(100svh - 56px)}
   .apre h1{font-size:35vw}
   .apre img{top:max(27vw,calc(100% - 181vw));bottom:auto;width:128vw;height:auto;max-width:none;transform:translateX(-47%)}
-  .apre p{font-size:min(13.5vw,5.9svh);bottom:24px;width:6em;color:var(--rosso)}
+  .apre p{font-size:min(13.5vw,5.9svh);bottom:24px;width:6.4em;color:var(--rosso)}
   .uno h2{font-size:15vw}.uno h2 .i{font-size:1.4em}
   .uno .campo{grid-column:bordo/bordofine!important;margin-top:24px;min-height:0;height:140vw}
   .uno .campo img{width:100%}
@@ -172,7 +172,7 @@ footer div{margin-top:clamp(40px,5vw,80px)}
 /* tablet in verticale: l'apertura torna come su computer */
 @media (min-width:600px) and (max-width:820px),(min-width:600px) and (orientation:portrait){
   .apre{height:max(62vw,520px)}
-  .apre h1{font-size:36vw}
+  .apre h1{font-size:35.4vw}
   .apre img{top:auto;bottom:0;width:auto;height:90%;transform:translateX(-50%)}
   .apre p{color:var(--carta);font-size:max(34px,4.7vw);bottom:5%;width:5.2em}
 }
@@ -192,6 +192,12 @@ footer div{margin-top:clamp(40px,5vw,80px)}
   .uno .campo.plx>img{width:100%}
   .salto .quadro{height:92svh}.salto .quadro>img{height:100%;object-position:68% 0}
 }
+/* tratti sottili del Bodoni: di suo, ai corpi grandi li assottiglia fino a farli sparire. Numero piu' basso = tratti piu' spessi */
+.t,.cap::first-letter,.metodo li::before{font-variation-settings:"opsz" 16}
+.uno h2,.viaggi-t h2,.v1 .r1,.v2 h3,.ck h3,.zk h3,.credo h2,.metodo h2,footer h2 span{font-variation-settings:"opsz" 24}
+.metodo h2 span{font-variation-settings:"opsz" 18}
+.apre h1,.fascia .b,.salto .w{font-variation-settings:"opsz" 40}
+@media (max-width:820px){.uno h2,.viaggi-t h2,.v1 .r1,.v2 h3,.ck h3,.zk h3,.credo h2,.metodo h2,footer h2 span{font-variation-settings:"opsz" 16}.apre h1,.fascia .b,.salto .w{font-variation-settings:"opsz" 24}}
 </style>
 </head>
 <body>
