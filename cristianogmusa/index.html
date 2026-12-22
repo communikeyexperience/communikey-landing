@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cristiano Musa</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://communikey-experience.it/cristianogmusa/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://communikey-experience.it/cristianogmusa/">
+<meta property="og:title" content="Cristiano Musa">
+<meta property="og:image" content="https://communikey-experience.it/cristianogmusa/immagini/anteprima.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="font/font.css">
+<style>
+:root{--rosso:#c4122f;--carta:#f3f2f0;--nero:#17120f;--blu:#aeb1ea;--notte:#23245c;--lato:clamp(20px,4vw,72px);--g:clamp(16px,2vw,32px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--carta);color:var(--nero);font-family:"Libre Franklin",system-ui,sans-serif;font-size:clamp(16px,1.2vw,19px);line-height:1.6;overflow-x:clip}
+img{display:block;width:100%}
+a{color:inherit}
+.t{font-family:"Bodoni Moda","Bodoni MT",Didot,serif;font-weight:600;line-height:.92;letter-spacing:-.025em}
+i,.i{font-style:italic}
+p+p{margin-top:.85em}
+p.t{margin:0}
+.nome{font-weight:600}
+:focus-visible{outline:3px solid var(--blu);outline-offset:3px}
+
+/* griglia a 12 colonne, con i margini come colonne esterne */
+.g{display:grid;grid-template-columns:[bordo] var(--lato) [inizio] repeat(12,minmax(0,1fr)) [fine] var(--lato) [bordofine];column-gap:var(--g)}
+.g>*{grid-column:inizio/fine}
+
+header.barra{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:0 var(--lato);height:56px;background:var(--carta);border-bottom:1px solid var(--nero)}
+header.barra .t{font-size:30px;font-weight:700;text-decoration:none;color:var(--rosso)}
+header.barra nav{display:flex;gap:clamp(14px,2.2vw,34px);font-size:15px}
+header.barra nav a{text-decoration:none;padding:8px 0}
+header.barra nav a:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+
+/* apertura */
+.apre{position:relative;height:min(calc(100svh - 56px),62vw);min-height:520px;background:var(--rosso);color:var(--carta);overflow:hidden}
+.apre h1{position:absolute;inset:.02em 0 auto;text-align:center;font-size:min(36vw,74svh);font-weight:700;line-height:.86;letter-spacing:-.045em}
+.apre img{position:absolute;bottom:0;left:50%;width:auto;height:90%;transform:translateX(-50%)}
+.apre p{position:absolute;left:var(--lato);bottom:5%;font-size:clamp(34px,4.7vw,90px);width:5.2em;line-height:.95}
+.sommario{padding-top:clamp(40px,6vw,96px);row-gap:28px}
+.sommario .t{grid-column:inizio/span 8;font-size:clamp(30px,4.1vw,70px);line-height:1.04}
+.sommario p.b{grid-column:10/fine;align-self:end}
+
+/* 1. ricerca continua */
+.uno{padding-top:clamp(80px,13vw,220px)}
+.uno h2{grid-row:1;z-index:2;font-size:clamp(54px,11vw,196px)}
+.uno h2 .i{display:block;color:var(--rosso);font-size:1.32em;letter-spacing:-.04em;margin-left:-.03em;white-space:nowrap}
+.uno .campo{grid-column:9/bordofine;grid-row:1/3;background:var(--blu);margin-top:clamp(60px,9vw,150px);align-self:stretch;position:relative;min-height:clamp(560px,62vw,1150px)}
+.uno .campo img{position:absolute;left:0;bottom:0;width:108%;max-width:none}
+.uno .testo{grid-column:inizio/8;grid-row:2;columns:2;column-gap:var(--g);padding:clamp(40px,5vw,80px) 0 24px}
+.cap::first-letter{font-family:"Bodoni Moda",serif;font-weight:700;font-size:4.5em;line-height:.74;float:left;padding:.08em .08em 0 0;color:var(--rosso)}
+
+/* intrecci, fascia piena */
+.fascia{position:relative;margin-top:clamp(80px,11vw,190px);height:min(66vw,100svh);min-height:480px;overflow:hidden;background:var(--rosso);color:#fff}
+.fascia>*{position:absolute}
+.fascia>img,.velo,.sopraf{inset:0;width:100%;height:100%;object-fit:cover}
+.velo{background:linear-gradient(90deg,#b3102b 0,#c4122f 30%,#fff 55%);mix-blend-mode:multiply}
+.fascia .b{position:absolute;left:0;right:0;top:50%;transform:translateY(-52%);text-align:center;font-size:25.5vw;font-weight:700;letter-spacing:-.04em;line-height:.95}
+.sopraf{clip-path:circle(17vw at 50% 50%)}
+.fascia .a{z-index:2;left:29vw;top:9%;font-size:5.6vw}
+.fascia .c{right:14vw;bottom:7%;font-size:5.6vw}
+
+/* 2. viaggi */
+.viaggi-t{padding-top:clamp(80px,12vw,200px);row-gap:24px}
+.viaggi-t h2{grid-column:4/fine;font-size:clamp(44px,8.4vw,150px)}
+.viaggi-t h2 span{display:block}
+.viaggi-t h2 span+span{margin-left:1.4em}
+.viaggi-t div{grid-column:inizio/span 4}
+.v1{padding-top:clamp(64px,9vw,150px)}
+.v1 figure{grid-column:bordo/8;grid-row:1/3}
+.v1 figure img{height:clamp(460px,66vw,1100px);object-fit:cover}
+.v1 h3{grid-column:8/fine;grid-row:1}
+.v1 h3 span{display:block}
+.v1 .r1{font-size:clamp(46px,7vw,124px)}
+.v1 .r2{font-size:clamp(30px,3.9vw,69px);margin-top:.2em}
+.v1 .r3{font-size:clamp(21px,2.5vw,44px);margin-top:.35em}
+.v1 .testo{grid-column:10/fine;grid-row:2;align-self:end}
+.v2{overflow-x:clip;margin-top:clamp(80px,12vw,200px);background:var(--notte);color:var(--carta);padding-bottom:clamp(56px,7vw,120px)}
+.v2 figure{grid-column:5/bordofine;grid-row:1}
+.v2 figure img{height:clamp(360px,50vw,880px);object-fit:cover;object-position:100% 50%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+.v2 h3{grid-column:inizio/fine;grid-row:1;z-index:2;align-self:end;font-size:clamp(46px,8.6vw,154px);margin-bottom:-.42em}
+.v2 h3 span{display:block}
+.v2 h3 .m{margin-left:.7em}
+.v2 .testo{grid-column:4/11;grid-row:2;padding-top:clamp(80px,9vw,150px)}
+.tondo{float:right;width:clamp(150px,19vw,330px);aspect-ratio:1;border-radius:50%;shape-outside:circle(50%);shape-margin:1.6em;margin:-.4em -5vw 0 0}
+
+/* salto */
+.salto{position:relative;overflow-x:clip}
+.salto .foto,.salto .sopra{width:100%;height:auto}
+.salto .sopra{position:absolute;inset:0}
+.salto .w{position:absolute;left:0;right:13vw;top:2vw;text-align:center;font-size:34vw;font-weight:700;color:var(--rosso);line-height:.8;letter-spacing:-.04em;transform:rotate(-4deg)}
+.salto .piano{position:relative;z-index:3;width:min(46vw,760px);margin:-19vw 0 0 var(--lato);background:var(--carta);padding:clamp(22px,3vw,52px) clamp(22px,3vw,52px) 0}
+.salto .piano .t{font-size:clamp(30px,4vw,68px);line-height:1;margin-bottom:.45em}
+
+/* 3. imprese */
+.imprese{margin-top:clamp(80px,11vw,180px)}
+.uno{overflow-x:clip}
+.ck{background:var(--blu);padding:clamp(48px,6vw,100px) 0 clamp(56px,7vw,120px);overflow:hidden}
+.ck h3{font-size:14.2vw;color:var(--rosso);letter-spacing:-.045em;white-space:nowrap;margin-left:-.02em}
+.ck p.sub{grid-column:5/fine;font-size:clamp(28px,4.4vw,78px);margin-top:.1em}
+.ck .testo{grid-column:5/12;columns:2;column-gap:var(--g);margin-top:clamp(32px,5vw,90px)}
+.zk{position:relative;background:var(--notte);color:var(--carta);padding:clamp(56px,8vw,140px) 0;isolation:isolate}
+.zk .f{grid-column:bordo/bordofine!important;position:absolute;inset:0 0 0 auto;width:68%;height:100%;object-fit:cover;object-position:76% 50%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 38%);mask-image:linear-gradient(90deg,transparent,#000 38%);z-index:-1}
+.zk h3{font-size:clamp(48px,10.4vw,186px)}
+.zk h3 span{display:block}
+.zk h3 span:nth-child(2){margin-left:1.1em}
+.zk .testo{grid-column:inizio/6;margin-top:clamp(40px,6vw,110px)}
+
+/* 4. credo */
+.credo{padding-top:clamp(80px,12vw,200px)}
+.credo h2{font-size:clamp(44px,8.4vw,150px);grid-column:inizio/fine}
+.credo dl{columns:3;column-gap:calc(var(--g)*1.6);margin-top:clamp(36px,5vw,90px)}
+.credo dl div{break-inside:avoid;border-top:1px solid var(--nero);padding:14px 0 30px}
+.credo dt{font-size:clamp(25px,2.5vw,44px);line-height:1;margin-bottom:.4em}
+.credo .grande dt{font-size:clamp(34px,4.6vw,82px);color:var(--rosso);line-height:.92}
+
+/* 5. metodo */
+.metodo{padding:clamp(80px,11vw,180px) 0 clamp(70px,9vw,150px)}
+.metodo h2{grid-column:inizio/9;font-size:clamp(60px,12.4vw,220px);z-index:1}
+.metodo h2 span{display:block;font-size:.44em;margin:.3em 0 0 .12em}
+.metodo .coach{grid-column:9/fine;align-self:end}
+.metodo ol{list-style:none;counter-reset:n;grid-column:inizio/fine;display:grid;grid-template-columns:repeat(5,1fr);gap:var(--g);margin-top:clamp(48px,7vw,120px)}
+.metodo li{counter-increment:n}
+.metodo li::before{content:counter(n);display:block;font:700 clamp(58px,7vw,124px)/.9 "Bodoni Moda",serif;color:var(--rosso);margin-bottom:.12em}
+
+footer{background:var(--rosso);color:var(--carta);padding:clamp(56px,8vw,140px) 0 clamp(36px,4vw,60px);overflow:hidden}
+footer h2{font-size:clamp(32px,5vw,90px);line-height:.98}
+footer h2 span{display:block;font-size:min(3.75em,20.5vw);letter-spacing:-.05em;margin:.06em 0 0 -.03em;line-height:1}
+footer div{margin-top:clamp(40px,5vw,80px)}
+
+@media (max-width:820px){
+  header.barra nav a:not(:last-child){display:none}
+  .g{column-gap:0}
+  .g>*{grid-column:inizio/fine!important;grid-row:auto!important}
+  .apre{height:calc(100svh - 56px)}
+  .apre h1{font-size:35vw}
+  .apre img{top:max(27vw,calc(100% - 181vw));bottom:auto;width:128vw;height:auto;max-width:none;transform:translateX(-47%)}
+  .apre p{font-size:min(13.5vw,5.9svh);bottom:24px;width:6em;color:var(--rosso)}
+  .uno h2{font-size:15vw}.uno h2 .i{font-size:1.4em}
+  .uno .campo{grid-column:bordo/bordofine!important;margin-top:24px;min-height:0;height:140vw}
+  .uno .campo img{width:100%}
+  .uno .testo,.ck .testo{columns:1}
+  .fascia{height:88svh}
+  .fascia>img{object-position:47% 50%}.velo,.sopraf{display:none}
+  .fascia .b{top:25%;transform:none;font-size:26vw;z-index:2}
+  .fascia .a{left:20px;top:4%;font-size:12vw}.fascia .c{right:20px;font-size:11vw;white-space:nowrap}
+  .viaggi-t h2 span+span{margin-left:0}
+  .v1 figure,.v2 figure{grid-column:bordo/bordofine!important}
+  .v1 h3{margin-top:28px}.v1 .testo{margin-top:24px}
+  .v1 .r1{font-size:15.5vw}.v1 .r2{font-size:9.3vw}.v1 .r3{font-size:6vw}
+  .v2 h3{font-size:13vw;margin:28px 0 0}.v2 h3 .m{margin-left:0}
+  .v2 .testo{padding-top:24px}
+  .salto{height:auto;overflow:hidden}
+  .salto .foto,.salto .sopra{height:92svh;object-fit:cover;object-position:73% 0}
+  .salto .w{right:0;top:8svh;font-size:39vw}
+  .salto .piano{width:auto;margin:-60px 20px 0;padding:24px 24px 0}
+  .ck h3{font-size:14vw}
+  .zk .f{width:100%;opacity:.4}
+  .v2 figure img{object-position:86% 50%;-webkit-mask-image:none;mask-image:none}
+  .credo dl{columns:1}
+  .metodo .coach{margin-top:28px}
+  .metodo ol{grid-template-columns:1fr;gap:26px}
+  .metodo li{display:grid;grid-template-columns:64px 1fr;align-items:start}
+  .metodo li::before{font-size:60px}
+  footer h2{font-size:10vw}footer h2 span{font-size:18.4vw}
+}
+/* tablet in verticale: l'apertura torna come su computer */
+@media (min-width:600px) and (max-width:820px),(min-width:600px) and (orientation:portrait){
+  .apre{height:max(62vw,520px)}
+  .apre h1{font-size:36vw}
+  .apre img{top:auto;bottom:0;width:auto;height:90%;transform:translateX(-50%)}
+  .apre p{color:var(--carta);font-size:max(34px,4.7vw);bottom:5%;width:5.2em}
+}
+
+/* parallasse: data-k e' la quota di scorrimento che la foto "trattiene" (0 ferma nella pagina, 1 ferma sullo schermo) */
+.plx.plx{overflow:hidden;overflow:clip} /* clip: la cornice non puo' scorrere al suo interno */
+.v1 figure.plx{height:clamp(440px,45vw,820px)}
+.v2 figure.plx{height:clamp(340px,44vw,780px)}
+.plx>img{display:block;width:100%;height:100%;object-fit:cover;will-change:transform}
+.uno .campo.plx>img{height:auto;width:108%}
+.salto .quadro{position:relative;height:62vw}
+.salto .quadro>img{position:absolute;inset:0;object-position:60% 0}
+.tondo.plx{display:block;position:relative}
+.tondo.plx>img{position:absolute;left:0;top:0}
+.zk .f.plx>img{object-position:76% 50%;-webkit-mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(transparent,#000 16%,#000 84%,transparent)}
+@media (max-width:820px){
+  .uno .campo.plx>img{width:100%}
+  .salto .quadro{height:92svh}.salto .quadro>img{height:100%;object-position:68% 0}
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <a class="t" href="#su" aria-label="Musa, torna in alto">Musa</a>
+  <nav aria-label="Sezioni"><a href="#chi">Chi sono</a><a href="#viaggi">I viaggi</a><a href="#imprese">Le imprese</a><a href="#credo">In cosa credo</a><a href="#parliamone">Parliamone</a></nav>
+</header>
+
+<main id="su">
+<section class="apre">
+  <h1 class="t">MUSA</h1>
+  <img src="immagini/cover_catalogo.webp" alt="Ritratto di Cristiano Musa in camicia bianca, con gli occhiali e un ciondolo a forma di civetta">
+  <p class="t">Ogni impresa è un salto <i>oltre.</i></p>
+</section>
+
+<section class="g sommario">
+  <p class="t">Il lavoro, per me, è <i>una ricerca che non finisce.</i> Preparazione, un piano, poi il salto.</p>
+  <p class="b"><span class="nome">Cristiano Musa, imprenditore.</span> Fondatore di Com &amp; Key Experience e di ZirkonIA.</p>
+</section>
+
+<section class="g uno" id="chi">
+  <h2 class="t">Non ripeto<br>il lavoro. <span class="i">Lo esploro.</span></h2>
+  <div class="campo plx" data-k=".24" data-m="giu"><img src="immagini/sguardo_lontano.webp" alt="Ritratto di Cristiano Musa in giacca blu e camicia bianca, lo sguardo lontano verso sinistra"></div>
+  <div class="testo">
+    <p class="cap">Per me fare impresa non significa ripetere ogni giorno le stesse azioni. Significa cercare.</p>
+    <p>Non è un caso che la stessa parola, impresa, voglia dire sia un’azienda sia un’avventura difficile. Per me sono la stessa cosa: un salto per andare oltre, il coraggio di cimentarsi in qualcosa di nuovo, magari essere il primo a farlo.</p>
+    <p>Mi riconosco nella figura dell’esploratore. Non uno sprovveduto: qualcuno che si è fatto le ossa, ha studiato, ha un piano. E poi, a un certo punto, salta, verso una meta che non è a portata di mano.</p>
+    <p>A tenermi in cammino c’è la tenacia, la mia alleata più grande. Se potessi lasciare un consiglio a me stesso di dieci anni fa, sarebbe lo stesso che mi ripeto oggi: persegui, persegui, persegui.</p>
+  </div>
+</section>
+
+<section class="fascia plx" data-k=".34" aria-label="È negli intrecci che nascono le idee">
+  <img src="immagini/g_intrecci.webp" alt="Fili di corda dorata che convergono in un grande anello intrecciato, su una parete rossa">
+  <p class="t a">È negli</p>
+  <p class="t b">intrecci</p>
+  <img src="immagini/g_fili.webp" alt="">
+  <div class="sopraf" aria-hidden="true"><p class="t b">intrecci</p></div>
+  <p class="t c i">che nascono le idee.</p>
+</section>
+
+<section class="g viaggi-t" id="viaggi">
+  <h2 class="t"><span>Viaggi,</span><span class="i">non settori.</span></h2>
+  <div><p>Un viaggio comincia quando entro in un mondo che non conosco. Ne imparo la lingua, a volte anche in senso letterale. Studio da capo, finché quel mondo non diventa mio. Poi riporto a casa una visione nuova e la metto al lavoro.</p></div>
+</section>
+
+<article class="g v1">
+  <figure class="plx" data-k=".48"><img src="immagini/g_biblioteca.webp" alt="Biblioteca scavata nella pietra, con un libro aperto su un leggio sotto una lama di luce"></figure>
+  <h3 class="t"><span class="r1">Leggere<br>a fondo,</span><span class="r2">verificare ogni fonte,</span><span class="r3">pesare ogni parola.</span></h3>
+  <div class="testo">
+    <p class="nome">Primo viaggio: la ricerca</p>
+    <p>Un dottorato in filologia classica a Torino, poi dieci anni da ricercatore a progetto nelle università di Cagliari e Venezia. A Venezia ho lavorato a Musisque Deoque, un progetto che ha portato in digitale la poesia latina con i suoi apparati critici.</p>
+    <p>È il metodo che uso ancora oggi. Quando una riforma ha chiuso le porte della ricerca, non ho aspettato.</p>
+  </div>
+</article>
+
+<article class="g v2">
+  <figure class="plx" data-k=".46"><img src="immagini/g_camera.webp" alt="Stanza buia che funziona come una camera oscura: da un foro la luce proietta sul muro un paesaggio capovolto"></figure>
+  <h3 class="t"><span>Un’immagine</span><span class="i m">funziona</span><span>quando ha</span><span class="m">uno scopo.</span></h3>
+  <div class="testo">
+    <span class="tondo plx" data-k=".2"><img src="immagini/g_cupola.webp" alt="Cupola di pietra vista dal basso, con la luce che entra dal centro come in un obiettivo"></span>
+    <p class="nome">Secondo viaggio: la fotografia</p>
+    <p>Dal 2014 i primi lavori miei, mentre ero ancora ricercatore; da gennaio 2016 la fotografia è diventata il mio mestiere. Quando era ormai imparato, sono ripartito da zero: mi sono immerso nella fotografia brasiliana di matrimonio e di famiglia, ne ho imparato la lingua e la cultura, e ho portato qui quella visione.</p>
+    <p>Per vedere in modo nuovo, a volte bisogna ricominciare da capo.</p>
+  </div>
+</article>
+
+<section class="salto">
+  <div class="quadro plx" data-k=".36">
+  <img class="foto" src="immagini/g_salto.webp" alt="Un uomo in abito scuro salta tra due pareti di roccia sopra un canyon">
+  <p class="t w" aria-hidden="true">salto.</p>
+  <img class="sopra" src="immagini/g_salto_fg.webp" alt="">
+  </div>
+  <div class="piano">
+    <h2 class="t">Mi preparo, faccio un piano. <i>Poi salto.</i></h2>
+    <p>Il salto non è mai alla cieca. Ogni viaggio parte con una rotta calcolata. Ma nessun calcolo dà la certezza del risultato: dà un piano d’azione e una direzione. Il resto è coraggio, la voglia di andare oltre. È una voglia che ho io, e che mi piace ritrovare nelle persone con cui lavoro.</p>
+  </div>
+</section>
+
+<div class="imprese" id="imprese">
+  <article class="g ck">
+    <h3 class="t">Cambiamento,</h3>
+    <p class="t sub">e gli strumenti per <i>avviarlo.</i></p>
+    <div class="testo">
+      <p class="nome">Com &amp; Key Experience</p>
+      <p>Lavora con imprese e professionisti che sentono di dover cambiare qualcosa: il modo in cui si presentano, il mercato a cui parlano, il valore che riescono a far riconoscere. Prima la strategia, poi l’esecuzione.</p>
+      <p>Il cambiamento non lo controlla nessuno da solo: dipende anche dalle scelte di chi lo vive. Il mio compito è avviarlo, con una direzione chiara e strumenti che restano all’impresa anche dopo di me.</p>
+    </div>
+  </article>
+  <article class="g zk">
+    <div class="f plx" data-k=".42" data-m="centro"><img src="immagini/g_pietra.webp" alt="Una grande pietra spaccata in due, con una rete di fili di luce all’interno"></div>
+    <h3 class="t"><span>Il sapere</span><span>di una vita,</span><span class="i">al lavoro.</span></h3>
+    <div class="testo">
+      <p class="nome">ZirkonIA</p>
+      <p>Un second brain per imprenditori, professionisti e team. Ascolta conversazioni, documenti e decisioni; li struttura in una rete di conoscenza sempre aggiornata; poi ragiona con la tua voce.</p>
+      <p>Il punto di partenza non è la tecnologia, è la persona: il suo modo di pensare, i suoi valori, le sue competenze. Il primo ZirkonIA è stato il mio. Lo uso ogni giorno.</p>
+    </div>
+  </article>
+</div>
+
+<section class="g credo" id="credo">
+  <h2 class="t">In cosa <i>credo</i></h2>
+  <dl>
+    <div class="grande"><dt class="t">Il lavoro è ricerca.</dt><dd>Non una ripetizione di gesti, ma un percorso di rinnovamento continuo. Quando qualcosa funziona, mi chiedo cosa c’è oltre.</dd></div>
+    <div><dt class="t">Scelgo cosa imparo.</dt><dd>Scegliere le fonti è già una scelta sul proprio futuro.</dd></div>
+    <div><dt class="t">Prima il calcolo, poi il coraggio.</dt><dd>Una rotta si calcola, il risultato no.</dd></div>
+    <div class="grande"><dt class="t">Il rumore non è valore.</dt><dd>Chi urla di più non vende di più: dopo un po’ il rumore diventa rumore di fondo.</dd></div>
+    <div><dt class="t">Il cambiamento è il vero prodotto.</dt><dd>Comunicazione, marketing e tecnologia valgono solo se mettono in moto qualcosa.</dd></div>
+    <div><dt class="t">Le cose fatte bene.</dt><dd>Non la perfezione, ma il meglio delle proprie possibilità, con impegno e senso del bello.</dd></div>
+    <div class="grande"><dt class="t">La macchina non deve pensare al posto nostro.</dt><dd>Il rischio vero non è la tecnologia: è accontentarsi della prima risposta e smettere di pensare.</dd></div>
+    <div><dt class="t">La libertà come bussola.</dt><dd>Quando una situazione non lascia spazio di scelta, di solito la direzione è sbagliata.</dd></div>
+  </dl>
+</section>
+
+<section class="g metodo">
+  <h2 class="t">Ascolto <span class="i">prima di proporre.</span></h2>
+  <div class="coach"><p>Dal 2024 sono coach professionista. Non offro il coaching come servizio: è la cultura con cui vivo e lavoro, in tutto quello che faccio.</p></div>
+  <ol>
+    <li><p><span class="nome">Ascolto.</span> Le risposte migliori di solito sono già nella persona che ho davanti.</p></li>
+    <li><p><span class="nome">Parto dal tuo obiettivo.</span> Mi interessa che tu lo raggiunga, non che tu sia soddisfatto di me.</p></li>
+    <li><p><span class="nome">Leggo a fondo.</span> Nessuna conclusione senza una fonte.</p></li>
+    <li><p><span class="nome">Prometto solo quello che posso fare.</span> Se non sono d’accordo, lo dico.</p></li>
+    <li><p><span class="nome">Strategia prima, esecuzione quando serve.</span> Un’idea vale quando arriva a terra.</p></li>
+  </ol>
+</section>
+</main>
+
+<footer class="g" id="parliamone">
+  <h2 class="t">Se guidi un’impresa e hai voglia di andare oltre, <span class="i">parliamone.</span></h2>
+  <div><p>[Contatti da inserire]</p></div>
+</footer>
+<script>
+(()=>{
+  // Parallasse. data-k: quota di scorrimento trattenuta (0 ferma nella pagina, 1 ferma sullo schermo).
+  // Senza data-m la foto si allunga e scorre nella cornice; "giu" scende dietro il bordo basso; "centro" oscilla attorno al suo posto.
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  const c=[...document.querySelectorAll('.plx')].map(e=>({e,i:[...e.children].filter(x=>x.tagName==='IMG'),k:+e.dataset.k,m:e.dataset.m||'corre'}));
+  const anello=document.querySelector('.sopraf'); let in_corso=false,H=0,L=0;
+  const misura=()=>{ if(innerWidth===L) return; L=innerWidth; H=innerHeight; // la barra del telefono che si nasconde non conta
+    c.forEach(o=>{o.h=o.e.clientHeight; o.corsa=o.k*(L<821?.62:1)*(H+o.h); // sul telefono meno corsa, per non ingrandire troppo
+      o.alta=Math.ceil(o.h+o.corsa);
+      if(o.m==='corre') o.i.forEach(x=>x.style.height=o.alta+'px')})};
+  const muovi=()=>{in_corso=false;
+    c.map(o=>[o,Math.min(1,Math.max(0,(H-o.e.getBoundingClientRect().top)/(H+o.h)))]).forEach(([o,p])=>{
+      const y=o.corsa*(o.m==='giu'?p:o.m==='centro'?p-.5:p-1);
+      o.i.forEach(x=>x.style.transform=`translate3d(0,${y.toFixed(1)}px,0)`);
+      if(anello&&o.e===anello.parentElement) anello.style.clipPath=`circle(${(.17*Math.max(o.e.clientWidth,o.alta*1.5)).toFixed(1)}px at 50% ${(o.alta/2+y).toFixed(1)}px)`;
+    })};
+  const chiedi=()=>{if(!in_corso){in_corso=true;requestAnimationFrame(muovi)}};
+  addEventListener('scroll',chiedi,{passive:true}); addEventListener('resize',()=>{misura();chiedi()}); addEventListener('load',()=>{L=0;misura();muovi()}); misura(); muovi();
+})();
+</script>
+</body>
+</html>
