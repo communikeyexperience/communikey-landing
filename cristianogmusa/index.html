@@ -32,10 +32,12 @@ p.t{margin:0}
 .g>*{grid-column:inizio/fine}
 
 header.barra{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:0 var(--lato);height:56px;background:var(--carta);border-bottom:1px solid var(--nero)}
-header.barra .t{font-size:30px;font-weight:700;text-decoration:none;color:var(--rosso)}
+header.barra .t{font-size:clamp(23px,2.5vw,30px);white-space:nowrap;font-weight:700;text-decoration:none;color:var(--rosso)}
 header.barra nav{display:flex;gap:clamp(14px,2.2vw,34px);font-size:15px}
 header.barra nav a{text-decoration:none;padding:8px 0}
 header.barra nav a:hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+@media (max-width:880px){header.barra nav a:not(:last-child){display:none}}
+@media (max-width:350px){header.barra{gap:14px}header.barra .t{font-size:20px}}
 
 /* apertura */
 .apre{--h:max(520px,min(100svh - 56px,62vw));--m:min(36vw,74svh);position:relative;height:var(--h);background:var(--rosso);color:var(--carta);overflow:hidden}
@@ -212,7 +214,7 @@ footer div{margin-top:clamp(40px,5vw,80px)}
 </head>
 <body>
 <header class="barra">
-  <a class="t" href="#su" aria-label="Musa, torna in alto">Musa</a>
+  <a class="t" href="#su" aria-label="Cristiano G. Musa, torna in alto">Cristiano G. Musa</a>
   <nav aria-label="Sezioni"><a href="#chi">Chi sono</a><a href="#storia">La mia storia</a><a href="#viaggi">I viaggi</a><a href="#imprese">Le imprese</a><a href="#credo">In cosa credo</a><a href="#parliamone">Parliamone</a></nav>
 </header>
 
